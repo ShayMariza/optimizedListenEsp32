@@ -13,3 +13,13 @@ Outline for an ESP32-WROOM-32 Wi-Fi monitor project.
 ## Build and flashing
 
 TODO: Add the selected toolchain, board settings, build steps, and flashing instructions.
+
+## VS Code IntelliSense
+
+The IntelliSense configuration searches the standard Arduino CLI package location
+for the ESP32 Arduino core. Settings are provided both at the repository root and
+in this project folder, depending on which folder you open in VS Code. Install the
+**esp32 by Espressif Systems** board package through Arduino IDE's Boards Manager
+(or Arduino CLI) so `Arduino.h` can be found. If the core is installed in a
+non-standard location, add its hardware package directory to
+`.vscode/c_cpp_properties.json`.
