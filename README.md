@@ -1,9 +1,6 @@
-# optimizedListeningEsp32
+# ESP32 Wi-Fi Monitor
 
-# ESP32 WiFi Monitor
-
-A modular WiFi promiscuous-mode monitoring application
-for the ESP32-WROOM-32.
+A modular Wi-Fi promiscuous-mode monitoring application for the ESP32-WROOM-32.
 
 ## Hardware
 
@@ -26,7 +23,7 @@ for the ESP32-WROOM-32.
 
 ## Configuration
 
-Modify include/Config.h.
+Modify `esp32-wifi-monitor/include/Config.h`.
 
 Example:
 
@@ -37,18 +34,18 @@ Example:
 
 ## Flashing
 
-1. Open esp32-wifi-monitor.ino.
-2. Select ESP32 Dev Module.
-3. Select the appropriate COM port.
-4. Compile and upload.
+1. Install **esp32 by Espressif Systems** in Arduino IDE's Boards Manager.
+2. Open `esp32-wifi-monitor/esp32-wifi-monitor.ino` in Arduino IDE.
+3. Select **ESP32 Dev Module** and the appropriate COM port.
+4. Verify, then upload.
 5. Open Serial Monitor at 115200 baud.
 
 ## Development
 
-Packet reception is handled by PacketHandler.
+Packet reception is handled by `PacketHandler`; `WifiMonitor` handles radio
+configuration; `PowerManager` handles sleep behavior. Configuration values are
+centralized in `esp32-wifi-monitor/include/Config.h`.
 
-WiFiMonitor handles radio configuration.
-
-PowerManager handles sleep behavior.
-
-Configuration values are centralized in Config.h.
+The root `.vscode/c_cpp_properties.json` configures IntelliSense for this
+workspace. The ESP32 Arduino core and Xtensa compiler paths use Arduino IDE's
+standard Windows `LOCALAPPDATA\Arduino15` installation.

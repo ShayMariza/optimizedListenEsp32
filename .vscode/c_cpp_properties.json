@@ -3,16 +3,21 @@
         {
             "name": "ESP32",
             "includePath": [
-                "${workspaceFolder}/esp32-wifi-monitor/**",
-                "${env:HOME}/.arduino15/packages/esp32/hardware/esp32/**"
+                "${workspaceFolder}/**",
+                "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/4.0.0/**",
+                "${env:LOCALAPPDATA}/Arduino15/packages/esp32/tools/esp32-libs/4.0.0/**"
             ],
             "defines": [
                 "ARDUINO_ARCH_ESP32"
             ],
+            "compilerPath": "${env:LOCALAPPDATA}/Arduino15/packages/esp32/tools/esp-x32/2512/bin/xtensa-esp32-elf-g++.exe",
+            "intelliSenseMode": "windows-gcc-x64",
+            "cppStandard": "gnu++17",
             "browse": {
                 "path": [
-                    "${workspaceFolder}/esp32-wifi-monitor",
-                    "${env:HOME}/.arduino15/packages/esp32/hardware/esp32"
+                    "${workspaceFolder}",
+                    "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/4.0.0",
+                    "${env:LOCALAPPDATA}/Arduino15/packages/esp32/tools/esp32-libs/4.0.0"
                 ],
                 "limitSymbolsToIncludedHeaders": true
             }

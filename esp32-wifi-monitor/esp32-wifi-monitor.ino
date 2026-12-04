@@ -1,10 +1,5 @@
-// Main program and execution flow.
-// TODO: Define setup and loop responsibilities.
-
-#include <Arduino.h>
-
+// Arduino core declarations are provided automatically by the Arduino build system.
 #include "include/Config.h"
-
 #include "src/WifiMonitor.h"
 #include "src/PowerManager.h"
 
